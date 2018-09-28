@@ -3,7 +3,7 @@
 $ brew install kibana@5.6
 ```
 
-# Edit your Kibana config to connect to Elasticsearch on port 9256
+## Edit your Kibana config to connect to Elasticsearch on port 9256
 ```
 $ cd /usr/local/Cellar/kibana@5.6/<version>/
 $ vi config/kibana.yml
@@ -11,7 +11,7 @@ $ vi config/kibana.yml
 elasticsearch.url: "http://localhost:9256"
 ```
 
-# Verify your installation
+## Verify your installation
 ```
 $ brew services start kibana@5.6
 ```
