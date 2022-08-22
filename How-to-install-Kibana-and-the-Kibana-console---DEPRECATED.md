@@ -1,3 +1,5 @@
+⚠️ THIS DOCUMENT HAS BEEN DEPRECATED! Please refer to https://github.com/GSA/i14y#docker-services for information on running Kibana with Docker.
+
 # Installation
 ```
 $ brew install kibana@5.6
